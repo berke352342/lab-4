@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Events — Grid Lab</title>
+  <link rel="stylesheet" href="styles.css"> <!-- adding our css -->
+  </head>
+
+<body>
+  <header class="site-header">
+    <div class="header-bg">
+      <h1> Campus Events! </h1>
+      <p class="lede">Finished example using CSS Grid + subgrid for aligned cards.</p>
+    </div>
+  </header>
+
+  <main> 
+    <section class="events">
+
+      <!-- card 1 -->
+      <article class="event-card">
+         <img src="images/event1.jpg" alt="Tech Career Fair" class="event-card__img">
+          <header class="event-card__header">
+          <time class="event-card__date" datetime="2025-11-14">
+            <span class="event-card__date-day">14</span>
+             <span class="event-card__date-mon">Oct</span>
+           </time>
+          <h2 class="event-card__title"> Tech Career Fair </h2>
+         </header>
+         <p class="event-card__desc"> Meet employers hiring software developers. Bring your resume and portfolio.</p>
+        <footer class="event-card__footer">
+          <a class="btn" href="#">Details</a>
+        </footer>
+      </article>
+
+      <!-- card  2-->
+      <article class="event-card">
+         <img src="images/event2.jpg" alt="Generative AI Workshop" class="event-card__img">
+         <header class="event-card__header">
+          <time class="event-card__date" datetime="2025-10-18">
+            <span class="event-card__date-day"> 18 </span>
+            <span class="event-card__date-mon"> Oct </span>
+          </time>
+          <h2 class="event-card__title">Generative AI Workshop</h2>
+         </header>
+        <p class="event-card__desc">Hands-on session covering ai basics. Bring a laptop.</p>
+         <footer class="event-card__footer">
+          <a class="btn" href="#">Details</a>
+        </footer>
+      </article>
+
+      <!-- card 3 -->
+      <article class="event-card">
+         <img src="images/event3.jpg" alt="Alumni Panel" class="event-card__img">
+          <header class="event-card__header">
+          <time class="event-card__date" datetime="2025-11-02">
+             <span class="event-card__date-day">02</span>
+             <span class="event-card__date-mon">Nov</span>
+           </time>
+           <h2 class="event-card__title">Alumni Panel: Careers in Game Dev</h2>
+        </header>
+         <p class="event-card__desc">Alumni discuss game programming, art, and technical design. Q and A to follow.</p>
+        <footer class="event-card__footer">
+           <a class="btn" href="#">Details</a>
+        </footer>
+      </article>
+
+      <!-- feature card -->
+        <article class="event-card event-card--featured">
+        <img src="images/event4.jpg" alt="Hackathon" class="event-card__img">
+      <header class="event-card__header">
+          <time class="event-card__date" datetime="2025-11-15">
+              <span class="event-card__date-day">15</span>
+            <span class="event-card__date-mon">Nov</span>
+           </time>
+          <h2 class="event-card__title">Hackathon: Climate + Code</h2>
+     </header>
+        <p class="event-card__desc"> 24-hour hackathon focused on sustanibility challenges on campus and in the community</p>
+        <footer class="event-card__footer">
+          <a class="btn" href="#">Register</a>
+        </footer>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
